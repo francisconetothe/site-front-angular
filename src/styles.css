@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* evita rolagem horizontal se algo ultrapassar */
+}
+.util {
+  max-width: 1280px; /* ou 1280px, se preferir */
+  margin: 0 auto;    /* centraliza horizontalmente */
+  padding: 0 20px;   /* evita que o conteúdo encoste nas bordas em telas menores */
+  box-sizing: border-box;
+}

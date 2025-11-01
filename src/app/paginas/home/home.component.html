@@ -1,0 +1,67 @@
+<!--BANNER PRINCIPAL-->
+<div class="banner-principal">
+  <img [src]="bannerUrl" alt="">
+</div>
+
+<!--QUEM SOMOS-->
+<div class="util">
+    <div class="quem-somos">
+        <div class="introducao">
+            <div class="titulos">{{titulo}}</div>
+            <div class="linha"></div>
+            <div class="texto-corrido">
+                <div [innerHTML]="texto" class="texto-corrido"></div>
+            </div>
+            <div class="chama_cta">Junte-se a nós</div>
+        </div>
+        <div class="fotos-quem-somos">
+            <ul>
+                <li *ngFor="let foto of fotos">
+                    <img [src]="foto.imagem_url" alt="Foto {{ foto.id }}" />
+                </li>
+                
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!--CAPELA-->
+<div class="capela">
+    <div class="util">
+        <div class="titulos">Capela virtual</div>
+        <div class="linha"></div>
+        <div class="itens-capela">
+            <ul>
+                <li><img src="/assets/capela-001.png" alt=""></li>
+                <li><img src="/assets/capela-001.png" alt=""></li>
+                <li><img src="/assets/capela-001.png" alt=""></li>
+                <li><img src="/assets/capela-001.png" alt=""></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!--TESTEMUNHOS-->
+<div class="util">
+    <div class="testemunhos">
+        <div class="testemunhos-info">
+            <div class="titulos">Testemunhos</div>
+             <div class="linha"></div>
+             <div class="texto-corrido">
+                    <p>“Nós nos entregamos, pela Graça do batismo, a Deus. Fazer os votos religiosos é nos comprometermos a levar essa entrega à perfeição na vida cotidiana. A nossa vocação batismal encontra, assim, a sinergia com a nossa profissão religiosa”</p>
+            
+            </div>
+            <div class="autor">
+                Frei Fulano
+            </div>
+        </div>
+        <div class="testemunhos-foto">
+            <img src="/assets/capela-001.png" alt="">
+        </div>
+    </div>    
+</div>
+
+<!--RODAPÉ-->
+<div class="rodape">
+  
+</div>

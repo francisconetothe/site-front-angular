@@ -1,0 +1,43 @@
+.topo {
+  width: 100%;  
+  top: 0;
+  left: 0;
+  z-index: 100;
+  padding: 20px 0;
+  background: url('/assets/topo-novo.png') top center / cover no-repeat;
+  display: flex;
+  justify-content: center; /* centraliza horizontalmente */
+}
+.topo-container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+header img{
+    width: 100px;
+}
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+.menu-horizontal {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu-horizontal li a {
+  font-family: 'Sansation', sans-serif;
+  font-weight: 300;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
